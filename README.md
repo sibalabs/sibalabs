@@ -46,6 +46,10 @@ A command center where a team of AI agents does the research and drafting, and y
 | [pricing-rules](https://github.com/sibalabs/pricing-rules) | Suggest discounts for slow-moving stock, never below your margin floor. | Hermes |
 | [supabase-launch-checklist](https://github.com/sibalabs/supabase-launch-checklist) | Ten things to check before you launch an app built on Supabase. | Security audits |
 
+## A reference build
+
+**[tutorlane-reference](https://github.com/sibalabs/tutorlane-reference)**: a multi-center tutoring platform built the way an independent technical review recommends. Every finding in the [sample review](https://github.com/sibalabs/tutorlane-reference/blob/main/docs/sample-technical-review.pdf) is fixed, and every fix has a test: 67 database access checks run on every pull request. Next.js 16 and Supabase.
+
 ## What working with me looks like
 
 1. **You send a message** about the process that eats your week.
